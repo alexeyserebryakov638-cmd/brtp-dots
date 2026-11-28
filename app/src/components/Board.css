@@ -1,0 +1,49 @@
+.board {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  touch-action: manipulation;
+}
+
+.board-background {
+  fill: var(--surface);
+}
+
+/* Сетка — едва заметная, чтобы поле читалось как бумага в клетку. */
+.board-grid line {
+  stroke: #eceae5;
+  stroke-width: 1;
+}
+
+.board-area {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-anchor: middle;
+  dominant-baseline: central;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.board-hit {
+  cursor: pointer;
+}
+
+/* Клад: золотая монета в клетке (часть 5 задания). */
+.board-treasure {
+  pointer-events: none;
+}
+
+.board-treasure-body {
+  fill: #e8b23a;
+  stroke: #a8781a;
+  stroke-width: 1.5;
+}
+
+.board-treasure-core {
+  fill: #a8781a;
+  opacity: 0.6;
+}
